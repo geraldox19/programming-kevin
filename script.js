@@ -21,7 +21,7 @@ botoesAdicionar.forEach(botao => {
         const nome = botao.getAttribute("data-nome");
         const preco = botao.getAttribute("data-preco");
 
-        const item = {item, preco}
+        const item = {nome, preco}
         carrinho.push(item);
 
         atualizaCarrinho();
