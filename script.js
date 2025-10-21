@@ -12,8 +12,10 @@ function atualizaCarrinho(){
         li = document.createElement('li');
         li.innerHTML = item.nome + " - " + item.preco;
         listaCarrinho.appendChild(li);
+        total += item.preco;
 
-    });     
+    });
+    totalTexto.innerHTML = "Total R$: " + total.toFixed(2);
 }
 
 botoesAdicionar.forEach(botao => {
